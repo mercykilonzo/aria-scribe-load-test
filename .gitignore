@@ -1,0 +1,17 @@
+# Test data: never commit recordings, scripts or anything Aria returned
+audio/*
+references/*
+transcripts/*
+!**/.gitkeep
+results/
+
+# Keys and tokens
+.env*
+*.token
+.aria_token
+
+# Python and macOS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
